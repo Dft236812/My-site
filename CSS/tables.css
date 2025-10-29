@@ -1,0 +1,22 @@
+body {
+  background-color: cyan;
+}
+
+p {
+  font-size: 24px;
+}
+
+table {
+    border: 5px orange double;
+}
+
+th, td {
+    border: 2px orange solid;
+    width: 25%;
+  }
+
+
+
+  td:hover {
+    background: linear-gradient(to left, red , orange, yellow, green, blue, aqua, purple);
+  }

@@ -1,0 +1,36 @@
+div {
+ width: 200px;
+ height: 200px;
+ background-color: red;
+}
+
+@keyframes myanimation1 {
+    from {background-color: red;}
+    to {background-color: yellow;}
+}
+
+#d1 {
+    animation-name: myanimation1;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation2 {
+   from {background-color: red;}
+    to  {background-color: orange}
+}
+#d2 {
+  animation-name: myAnimation2;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes myAnimation3 {
+    from{left: 0px;}
+    to {right: 900px;}
+}
+
+#d3 {
+   animation-name: myAnimation3;
+   animation-iteration-count: infinite;
+}

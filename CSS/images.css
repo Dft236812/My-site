@@ -1,0 +1,43 @@
+body {
+    background-color: #ffff;
+}
+
+p{
+    font-size: 0.8in;
+    color: blue;
+    background-image: url(https://images.pexels.com/photos/255379/pexels-photo-255379.jpeg);
+    background-size: cover;
+}
+
+div {
+    width: 500px;
+    height: 500px;
+}
+
+#d1 {
+ background-image: url(https://t4.ftcdn.net/jpg/03/16/56/99/360_F_316569921_LEYs6xNlDKhGRxah8mxRjxvqXPjBK8SW.jpg);
+ background-size: 500px 500px;
+ border: 30px, groove gold;
+}
+
+#d2 {
+    border: 30px ridge blue;
+}
+
+#img1 {
+    width: 50%;
+}
+
+#img2{
+    width: 500px;
+    border: 30px solid;
+    border-image: linear-gradient(red, orange, yellow, green, blue, aqua, indigo) 30;
+    margin: 30px;
+}
+
+#img3 {
+    width: 500px;
+    height: 500px;
+    border: 30px, groove blue
+}
+
